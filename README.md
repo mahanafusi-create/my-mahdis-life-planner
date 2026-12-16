@@ -1,3 +1,3 @@
-# MY mahdis Life Planner
+# مهدیه
 
-Persian RTL personal life planner application.
+برنامه‌ریز شخصی زندگی با رابط فارسی و راست‌چین.
